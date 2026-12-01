@@ -1,6 +1,6 @@
 # Forecast-to-decision evaluation of carbon-aware computing
 
-Code, stored results and tests accompanying the article *Forecast-to-Decision Evaluation of Carbon-Aware Computing: A Multi-Grid Study of Carbon-Intensity Prediction and Workload Scheduling* (submitted to *Sustainable Computing: Informatics and Systems*).
+Code, stored results and tests accompanying the article *Forecast-to-Decision Evaluation of Carbon-Aware Computing: A Multi-Grid Study of Carbon-Intensity Prediction and Workload Scheduling* 
 
 The study evaluates carbon-intensity forecasts by the scheduling decisions they produce, using hourly EIA-930 data for eight US grid regions under a release-time-constrained protocol: every feature, training label and conformal residual is used only after the date on which EIA would have published it. Forecasts are scored by emissions saved relative to running jobs immediately, against an exact perfect-foresight oracle.
 
